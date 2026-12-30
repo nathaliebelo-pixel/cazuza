@@ -19,7 +19,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 nav{display:flex;gap:clamp(14px,2vw,26px);padding:12px 0;font-weight:650}
 nav a{padding:10px 0;text-decoration:none}nav a:hover{text-decoration:underline;text-decoration-thickness:3px}
 /* seis letras na largura toda, esticadas como tipo de madeira */
-h1{font-size:calc((100vw - 2*var(--lado))*.229);text-transform:uppercase;letter-spacing:-.045em;white-space:nowrap;line-height:.74;padding-bottom:.1em;transform-origin:0 100%;transform:scaleY(1.15)}
+h1{font-size:calc((100vw - 2*var(--lado))*.229);text-transform:uppercase;letter-spacing:-.045em;white-space:nowrap;line-height:.74;padding-bottom:.1em;transform-origin:0 100%;transform:scaleY(1.15);pointer-events:none}
 @media (max-width:700px){h1{transform:scaleY(1.7)}}
 .rodape-cartaz{display:grid;grid-template-columns:auto minmax(0,34em) auto;gap:20px 48px;align-items:end;padding-top:18px}
 .datas{font-weight:750;line-height:1.35}
