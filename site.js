@@ -26,6 +26,9 @@ $('#antes').addEventListener('click', () => irPara(atual - 1));
 $('#depois').addEventListener('click', () => irPara(atual + 1));
 irPara(0);
 
+// ---------- curiosidades ----------
+$('#fatos').innerHTML = CURIOSIDADES.map(([t, x]) => `<article><h3>${t}</h3><p>${x}</p></article>`).join('');
+
 // ---------- discos ----------
 $('#lista').innerHTML = DISCOS.map(([ano, nome, tipo, texto]) =>
   `<details name="disco"><summary><span>${ano}</span><b>${nome}</b><i>${tipo}</i></summary><p>${texto}</p></details>`).join('');

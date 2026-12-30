@@ -14,7 +14,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 
 .cartaz{min-height:100svh;display:flex;flex-direction:column;padding:0 var(--lado) 34px;
  background:linear-gradient(180deg,var(--sol) 12%,var(--rosa) 56%,var(--ceu) 100%);overflow:hidden}
-nav{display:flex;gap:26px;padding:12px 0;font-weight:650}
+nav{display:flex;gap:clamp(14px,2vw,26px);padding:12px 0;font-weight:650}
 nav a{padding:10px 0;text-decoration:none}nav a:hover{text-decoration:underline;text-decoration-thickness:3px}
 /* seis letras na largura toda, altas como tipo de madeira */
 h1{font-size:calc((100vw - 2*var(--lado))*.229);text-transform:uppercase;letter-spacing:-.045em;white-space:nowrap;margin:auto 0;transform-origin:0 50%;transform:scaleY(1.7);padding:.18em 0;line-height:.9}
@@ -40,6 +40,13 @@ section{padding:clamp(64px,10vw,130px) var(--lado)}
 .setas button{background:none;border:2px solid var(--tinta);padding:11px 20px;font-weight:650}
 .setas button:hover:not(:disabled){background:var(--sol)}.setas button:disabled{opacity:.35;cursor:default}
 @media (max-width:760px){.momento{grid-template-columns:1fr;min-height:330px;align-content:start}}
+
+.curiosidades{background:var(--sol)}
+#fatos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(32px,6vw,96px);margin-top:44px}
+#fatos article{border-top:4px solid var(--tinta);padding:20px 0 44px}
+#fatos h3{font-size:clamp(25px,3vw,38px);line-height:1.05;margin-bottom:14px}
+#fatos p{max-width:34em}
+@media (max-width:760px){#fatos{grid-template-columns:1fr}}
 
 .discos{background:var(--tinta);color:var(--papel)}
 .discos>p{margin:18px 0 38px;max-width:34em}
