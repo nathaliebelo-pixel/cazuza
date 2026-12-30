@@ -81,6 +81,7 @@ section{padding:clamp(64px,10vw,130px) var(--lado)}
 .opcoes button:disabled{cursor:default;color:var(--tinta)}
 .opcoes .certa,.opcoes .certa:disabled{background:var(--tinta);color:var(--papel)}
 .opcoes .errada{text-decoration:line-through;text-decoration-thickness:2px}
+.junto{white-space:nowrap}
 .lacuna{display:inline-block;min-width:3.2em;border-bottom:.12em solid;text-align:center;line-height:1}
 form{display:flex;flex-wrap:wrap;gap:10px;margin-top:34px}
 form label{flex-basis:100%;font-weight:650}

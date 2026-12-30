@@ -70,7 +70,7 @@ function perguntar() {
   const q = rodada[n], letra = !!q.v;
   palco.innerHTML = `<div class="andamento"><span>Pergunta ${n + 1} de ${rodada.length}</span><span>Acertos: ${acertos}</span></div>
     <div class="barra"><i style="width:${n / rodada.length * 100}%"></i></div>
-    <h2 class="pergunta" tabindex="-1">${letra ? '“' + q.v.replace('___', '<span class="lacuna"><span class="palavra" aria-label="palavra que falta">&nbsp;</span></span>') + '”' : q.p}</h2>
+    <h2 class="pergunta" tabindex="-1">${letra ? '“' + (q.v + '”').replace(/___(\S*)/, '<span class="junto"><span class="lacuna"><span class="palavra" aria-label="palavra que falta">&nbsp;</span></span>$1</span>') : q.p}</h2>
     ${letra ? `<form><label for="resposta">Que palavra falta?</label>
       <input id="resposta" autocomplete="off" autocapitalize="none" spellcheck="false" enterkeyhint="done">
       <button class="botao">Conferir</button><button class="botao claro" type="button" id="dica">Dica</button></form>`
