@@ -34,7 +34,7 @@ $('#lista').innerHTML = DISCOS.map(([ano, nome, tipo, texto]) =>
   `<details name="disco"><summary><span>${ano}</span><b>${nome}</b><i>${tipo}</i></summary><p>${texto}</p></details>`).join('');
 
 // ---------- quiz ----------
-const palco = $('#palco'), TOTAL = 10;
+const palco = $('#palco'), N_FATOS = 10, N_VERSOS = 5; // perguntas por rodada
 let modo, rodada, n, acertos, erros;
 const normal = s => s.normalize('NFD').replace(/[^a-zA-Z]/g, '').toLowerCase();
 
@@ -52,18 +52,18 @@ function sortear(banco, k) {
 }
 
 function inicio() {
-  palco.innerHTML = `<h2 tabindex="-1">Você sabe de cor?</h2><p>São dez perguntas por rodada, sorteadas entre ${FATOS.length + LETRAS.length}. Jogue de novo e virão outras.</p>
+  palco.innerHTML = `<h2 tabindex="-1">Você sabe de cor?</h2><p>As perguntas são sorteadas entre ${FATOS.length + LETRAS.length}. Jogue de novo e virão outras.</p>
     <div class="modos">
-      <button type="button" data-modo="vida"><b>Fatos da vida</b><span>Quatro alternativas, uma certa.</span></button>
-      <button type="button" data-modo="letra"><b>Complete a letra</b><span>Digite a palavra que falta no verso.</span></button>
+      <button type="button" data-modo="vida"><b>Fatos da vida</b><span>Dez perguntas com quatro alternativas.</span></button>
+      <button type="button" data-modo="letra"><b>Complete a letra</b><span>Cinco versos. Digite o que falta em cada um.</span></button>
       <button type="button" data-modo="tudo"><b>Tudo junto</b><span>Cinco fatos e cinco versos, misturados.</span></button>
     </div>`;
   palco.querySelectorAll('[data-modo]').forEach(b => b.addEventListener('click', () => comecar(b.dataset.modo)));
 }
 function comecar(m) {
   modo = m; n = acertos = 0; erros = [];
-  rodada = m === 'vida' ? sortear(FATOS, TOTAL) : m === 'letra' ? sortear(LETRAS, TOTAL)
-    : misturar([...sortear(FATOS, TOTAL / 2), ...sortear(LETRAS, TOTAL / 2)]);
+  rodada = m === 'vida' ? sortear(FATOS, N_FATOS) : m === 'letra' ? sortear(LETRAS, N_VERSOS)
+    : misturar([...sortear(FATOS, N_FATOS / 2), ...sortear(LETRAS, N_VERSOS)]);
   perguntar();
 }
 function perguntar() {
