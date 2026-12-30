@@ -69,15 +69,12 @@ const LETRAS = [
   {v: 'Eu quero a sorte de um amor ___, com sabor de fruta mordida', r: 'tranquilo', m: 'Todo Amor Que Houver Nessa Vida', a: 'Cazuza e Frejat'},
   {v: 'Vivo num clipe sem nexo, um Pierrot retrocesso, meio ___ e rock\'n roll', r: 'bossa nova', m: 'Faz Parte do Meu Show', a: 'Cazuza e Renato Ladeira'},
   {v: 'Eu protegi o teu nome por amor, em um codinome, ___', r: 'beija-flor', m: 'Codinome Beija-Flor', a: 'Cazuza, Ezequiel Neves e Reinaldo Arias'},
-  {v: 'Raspas e restos me ___', r: 'interessam', m: 'Maior Abandonado', a: 'Cazuza e Frejat'},
-  {v: 'Senhoras e senhores, trago boas ___', r: 'novas', m: 'Boas Novas', a: 'Cazuza'},
+  {v: 'Pequenas porções de ilusão, mentiras sinceras me ___', r: 'interessam', m: 'Maior Abandonado', a: 'Cazuza e Frejat'},
+  {v: 'Senhoras e senhores, trago boas novas, eu vi a cara da ___ e ela estava viva', r: 'morte', m: 'Boas Novas', a: 'Cazuza'},
   {v: 'Meus heróis morreram de ___, meus inimigos estão no poder', r: 'overdose', m: 'Ideologia', a: 'Cazuza e Frejat'},
   {v: 'Eu vejo o futuro repetir o passado, eu vejo um ___ de grandes novidades, o tempo não para', r: 'museu', m: 'O Tempo Não Para', a: 'Cazuza e Arnaldo Brandão'},
-  {v: 'Pode seguir a tua ___', r: 'estrela', m: 'Bete Balanço', a: 'Cazuza e Frejat'},
-  {v: 'Pequenas porções de ___', r: 'ilusão', m: 'Maior Abandonado', a: 'Cazuza e Frejat'},
-  {v: 'Pra que mentir, fingir que ___?', r: 'perdoou', m: 'Codinome Beija-Flor', a: 'Cazuza, Ezequiel Neves e Reinaldo Arias'},
-  {v: 'Te pego na escola e encho a tua ___', r: 'bola', m: 'Faz Parte do Meu Show', a: 'Cazuza e Renato Ladeira'},
-  {v: 'A burguesia ___', r: 'fede', m: 'Burguesia', a: 'Cazuza, George Israel e Ezequiel Neves'},
-  {v: 'Eu preciso dizer que te ___', r: 'amo', m: 'Preciso Dizer Que Te Amo', a: 'Cazuza, Dé e Bebel Gilberto'},
-  {v: 'Vamos pedir ___', r: 'piedade', m: 'Blues da Piedade', a: 'Cazuza e Frejat'}
+  {v: 'O teu futuro é ___, eu vejo grana, eu vejo dor no paraíso perigoso que a palma da tua mão mostrou', r: 'duvidoso', m: 'Bete Balanço', a: 'Cazuza e Frejat'},
+  {v: 'Enquanto houver burguesia, não vai haver ___', r: 'poesia', m: 'Burguesia', a: 'Cazuza, George Israel e Ezequiel Neves'},
+  {v: 'E nessa novela eu não quero ser teu ___... É que eu preciso dizer que eu te amo, te ganhar ou perder sem engano', r: 'amigo', m: 'Preciso Dizer Que Te Amo', a: 'Cazuza, Dé e Bebel Gilberto'},
+  {v: 'Vamos pedir piedade, Senhor, piedade pra essa gente careta e ___', r: 'covarde', m: 'Blues da Piedade', a: 'Cazuza e Frejat'}
 ];
