@@ -36,7 +36,7 @@ $('#lista').innerHTML = DISCOS.map(([ano, nome, tipo, texto]) =>
 // ---------- quiz ----------
 const palco = $('#palco'), TOTAL = 10;
 let modo, rodada, n, acertos, erros;
-const normal = s => s.normalize('NFD').replace(/[^a-zA-Z ]/g, '').trim().toLowerCase();
+const normal = s => s.normalize('NFD').replace(/[^a-zA-Z]/g, '').toLowerCase();
 
 // Sorteia sem repetir: uma pergunta só volta depois que o banco inteiro já saiu.
 const pilhas = new Map();
@@ -71,7 +71,7 @@ function perguntar() {
   palco.innerHTML = `<div class="andamento"><span>Pergunta ${n + 1} de ${rodada.length}</span><span>Acertos: ${acertos}</span></div>
     <div class="barra"><i style="width:${n / rodada.length * 100}%"></i></div>
     <h2 class="pergunta" tabindex="-1">${letra ? '“' + (q.v + '”').replace(/___(\S*)/, '<span class="junto"><span class="lacuna"><span class="palavra" aria-label="palavra que falta">&nbsp;</span></span>$1</span>') : q.p}</h2>
-    ${letra ? `<form><label for="resposta">Que palavra falta?</label>
+    ${letra ? `<form><label for="resposta">O que falta no verso?</label>
       <input id="resposta" autocomplete="off" autocapitalize="none" spellcheck="false" enterkeyhint="done">
       <button class="botao">Conferir</button><button class="botao claro" type="button" id="dica">Dica</button></form>`
     : `<div class="opcoes">${misturar(q.o).map(o => `<button type="button">${o}</button>`).join('')}</div>`}
@@ -79,7 +79,7 @@ function perguntar() {
   if (letra) {
     const campo = $('#resposta'), form = palco.querySelector('form');
     $('#dica').addEventListener('click', e => {
-      e.target.disabled = true; e.target.textContent = `Começa com “${q.r[0]}”, ${q.r.length} letras`; campo.focus();
+      e.target.disabled = true; e.target.textContent = `Começa com “${q.r[0]}”, ${normal(q.r).length} letras${q.r.includes(' ') ? ', duas palavras' : ''}`; campo.focus();
     });
     form.addEventListener('submit', e => {
       e.preventDefault();
@@ -110,7 +110,7 @@ function responder(certo, q, dito) {
     <div class="acoes"><button type="button" class="botao" id="segue">${ultima ? 'Ver resultado' : 'Próxima pergunta'}</button>${ouvir}</div></div>`;
   // textContent: o que a pessoa digitou nunca vira HTML
   caixa.querySelector('p').textContent = q.v
-    ? `${certo ? '' : `Você escreveu “${dito}”; a palavra é “${q.r}”. `}O verso é de “${q.m}”, de ${q.a}.`
+    ? `${certo ? '' : `Você escreveu “${dito}”; o certo é “${q.r}”. `}O verso é de “${q.m}”, de ${q.a}.`
     : `${certo ? '' : `A resposta é ${q.o[0]}. `}${q.x}`;
   palco.querySelector('.andamento span:last-child').textContent = 'Acertos: ' + acertos;
   palco.querySelector('.barra i').style.width = (n + 1) / rodada.length * 100 + '%';

@@ -60,24 +60,21 @@ const FATOS = [
   {p: 'Em que ano Cazuza contou publicamente que tinha aids?', o: ['1989', '1985', '1987', '1990'], x: 'O diagnóstico veio em 1987, mas ele só o revelou em fevereiro de 1989, à Folha de S.Paulo.'}
 ];
 
-// v: verso com ___ no lugar da palavra, r: resposta
+// v: verso com ___ no lugar da palavra, r: resposta (acentos, hífens, espaços e maiúsculas não contam)
 const LETRAS = [
   {v: 'Amor da minha vida, daqui até a eternidade, nossos destinos foram traçados na ___', r: 'maternidade', m: 'Exagerado', a: 'Cazuza, Ezequiel Neves e Leoni'},
-  {v: 'Brasil, mostra tua ___', r: 'cara', m: 'Brasil', a: 'Cazuza, George Israel e Nilo Romero'},
-  {v: 'Eu vejo o futuro repetir o ___', r: 'passado', m: 'O Tempo Não Para', a: 'Cazuza e Arnaldo Brandão'},
-  {v: 'Pro dia nascer ___', r: 'feliz', m: 'Pro Dia Nascer Feliz', a: 'Cazuza e Frejat'},
-  {v: 'Eu quero a sorte de um amor ___', r: 'tranquilo', m: 'Todo Amor Que Houver Nessa Vida', a: 'Cazuza e Frejat'},
-  {v: 'Faz parte do meu ___', r: 'show', m: 'Faz Parte do Meu Show', a: 'Cazuza e Renato Ladeira'},
-  {v: 'Protegi teu nome por ___', r: 'amor', m: 'Codinome Beija-Flor', a: 'Cazuza, Ezequiel Neves e Reinaldo Arias'},
+  {v: 'Brasil, mostra tua ___, quero ver quem paga pra gente ficar assim', r: 'cara', m: 'Brasil', a: 'Cazuza, George Israel e Nilo Romero'},
+  {v: 'A tua piscina tá cheia de ratos, tuas ideias não correspondem aos fatos, o ___ não para', r: 'tempo', m: 'O Tempo Não Para', a: 'Cazuza e Arnaldo Brandão'},
+  {v: 'Pro dia nascer feliz, essa é a vida que eu quis, o mundo inteiro acordar, e a gente ___', r: 'dormir', m: 'Pro Dia Nascer Feliz', a: 'Cazuza e Frejat'},
+  {v: 'Eu quero a sorte de um amor ___, com sabor de fruta mordida', r: 'tranquilo', m: 'Todo Amor Que Houver Nessa Vida', a: 'Cazuza e Frejat'},
+  {v: 'Vivo num clipe sem nexo, um Pierrot retrocesso, meio ___ e rock\'n roll', r: 'bossa nova', m: 'Faz Parte do Meu Show', a: 'Cazuza e Renato Ladeira'},
+  {v: 'Eu protegi o teu nome por amor, em um codinome, ___', r: 'beija-flor', m: 'Codinome Beija-Flor', a: 'Cazuza, Ezequiel Neves e Reinaldo Arias'},
   {v: 'Raspas e restos me ___', r: 'interessam', m: 'Maior Abandonado', a: 'Cazuza e Frejat'},
   {v: 'Senhoras e senhores, trago boas ___', r: 'novas', m: 'Boas Novas', a: 'Cazuza'},
   {v: 'Meus heróis morreram de ___, meus inimigos estão no poder', r: 'overdose', m: 'Ideologia', a: 'Cazuza e Frejat'},
-  {v: 'A tua piscina tá cheia de ___', r: 'ratos', m: 'O Tempo Não Para', a: 'Cazuza e Arnaldo Brandão'},
-  {v: 'Eu vejo um museu de grandes ___', r: 'novidades', m: 'O Tempo Não Para', a: 'Cazuza e Arnaldo Brandão'},
-  {v: 'Qual é o teu negócio? O nome do teu ___?', r: 'sócio', m: 'Brasil', a: 'Cazuza, George Israel e Nilo Romero'},
+  {v: 'Eu vejo o futuro repetir o passado, eu vejo um ___ de grandes novidades, o tempo não para', r: 'museu', m: 'O Tempo Não Para', a: 'Cazuza e Arnaldo Brandão'},
   {v: 'Pode seguir a tua ___', r: 'estrela', m: 'Bete Balanço', a: 'Cazuza e Frejat'},
   {v: 'Pequenas porções de ___', r: 'ilusão', m: 'Maior Abandonado', a: 'Cazuza e Frejat'},
-  {v: 'Ser teu pão, ser tua ___', r: 'comida', m: 'Todo Amor Que Houver Nessa Vida', a: 'Cazuza e Frejat'},
   {v: 'Pra que mentir, fingir que ___?', r: 'perdoou', m: 'Codinome Beija-Flor', a: 'Cazuza, Ezequiel Neves e Reinaldo Arias'},
   {v: 'Te pego na escola e encho a tua ___', r: 'bola', m: 'Faz Parte do Meu Show', a: 'Cazuza e Renato Ladeira'},
   {v: 'A burguesia ___', r: 'fede', m: 'Burguesia', a: 'Cazuza, George Israel e Ezequiel Neves'},
