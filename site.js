@@ -38,8 +38,21 @@ const palco = $('#palco'), TOTAL = 10;
 let modo, rodada, n, acertos, erros;
 const normal = s => s.normalize('NFD').replace(/[^a-zA-Z ]/g, '').trim().toLowerCase();
 
+// Sorteia sem repetir: uma pergunta só volta depois que o banco inteiro já saiu.
+const pilhas = new Map();
+function sortear(banco, k) {
+  let pilha = pilhas.get(banco) || [];
+  const saem = pilha.splice(0, k);
+  if (saem.length < k) {
+    pilha = misturar(banco.filter(q => !saem.includes(q)));
+    saem.push(...pilha.splice(0, k - saem.length));
+  }
+  pilhas.set(banco, pilha);
+  return saem;
+}
+
 function inicio() {
-  palco.innerHTML = `<h2 tabindex="-1">Você sabe de cor?</h2><p>São dez perguntas por rodada. Escolha por onde começar.</p>
+  palco.innerHTML = `<h2 tabindex="-1">Você sabe de cor?</h2><p>São dez perguntas por rodada, sorteadas entre ${FATOS.length + LETRAS.length}. Jogue de novo e virão outras.</p>
     <div class="modos">
       <button type="button" data-modo="vida"><b>Fatos da vida</b><span>Quatro alternativas, uma certa.</span></button>
       <button type="button" data-modo="letra"><b>Complete a letra</b><span>Digite a palavra que falta no verso.</span></button>
@@ -49,8 +62,8 @@ function inicio() {
 }
 function comecar(m) {
   modo = m; n = acertos = 0; erros = [];
-  const f = misturar(FATOS), l = misturar(LETRAS);
-  rodada = m === 'vida' ? f.slice(0, TOTAL) : m === 'letra' ? l.slice(0, TOTAL) : misturar([...f.slice(0, TOTAL / 2), ...l.slice(0, TOTAL / 2)]);
+  rodada = m === 'vida' ? sortear(FATOS, TOTAL) : m === 'letra' ? sortear(LETRAS, TOTAL)
+    : misturar([...sortear(FATOS, TOTAL / 2), ...sortear(LETRAS, TOTAL / 2)]);
   perguntar();
 }
 function perguntar() {

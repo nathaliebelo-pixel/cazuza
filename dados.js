@@ -71,5 +71,19 @@ const LETRAS = [
   {v: 'Faz parte do meu ___', r: 'show', m: 'Faz Parte do Meu Show', a: 'Cazuza e Renato Ladeira'},
   {v: 'Protegi teu nome por ___', r: 'amor', m: 'Codinome Beija-Flor', a: 'Cazuza, Ezequiel Neves e Reinaldo Arias'},
   {v: 'Raspas e restos me ___', r: 'interessam', m: 'Maior Abandonado', a: 'Cazuza e Frejat'},
-  {v: 'Senhoras e senhores, trago boas ___', r: 'novas', m: 'Boas Novas', a: 'Cazuza'}
+  {v: 'Senhoras e senhores, trago boas ___', r: 'novas', m: 'Boas Novas', a: 'Cazuza'},
+  {v: 'Eu nunca mais vou respirar se você não me ___', r: 'notar', m: 'Exagerado', a: 'Cazuza, Ezequiel Neves e Leoni'},
+  {v: 'Te trago mil rosas ___', r: 'roubadas', m: 'Exagerado', a: 'Cazuza, Ezequiel Neves e Leoni'},
+  {v: 'Meus heróis morreram de ___', r: 'overdose', m: 'Ideologia', a: 'Cazuza e Frejat'},
+  {v: 'A tua piscina tá cheia de ___', r: 'ratos', m: 'O Tempo Não Para', a: 'Cazuza e Arnaldo Brandão'},
+  {v: 'Eu vejo um museu de grandes ___', r: 'novidades', m: 'O Tempo Não Para', a: 'Cazuza e Arnaldo Brandão'},
+  {v: 'Qual é o teu negócio? O nome do teu ___?', r: 'sócio', m: 'Brasil', a: 'Cazuza, George Israel e Nilo Romero'},
+  {v: 'Pode seguir a tua ___', r: 'estrela', m: 'Bete Balanço', a: 'Cazuza e Frejat'},
+  {v: 'Pequenas porções de ___', r: 'ilusão', m: 'Maior Abandonado', a: 'Cazuza e Frejat'},
+  {v: 'Ser teu pão, ser tua ___', r: 'comida', m: 'Todo Amor Que Houver Nessa Vida', a: 'Cazuza e Frejat'},
+  {v: 'Pra que mentir, fingir que ___?', r: 'perdoou', m: 'Codinome Beija-Flor', a: 'Cazuza, Ezequiel Neves e Reinaldo Arias'},
+  {v: 'Te pego na escola e encho a tua ___', r: 'bola', m: 'Faz Parte do Meu Show', a: 'Cazuza e Renato Ladeira'},
+  {v: 'A burguesia ___', r: 'fede', m: 'Burguesia', a: 'Cazuza, George Israel e Ezequiel Neves'},
+  {v: 'Eu preciso dizer que te ___', r: 'amo', m: 'Preciso Dizer Que Te Amo', a: 'Cazuza, Dé e Bebel Gilberto'},
+  {v: 'Vamos pedir ___', r: 'piedade', m: 'Blues da Piedade', a: 'Cazuza e Frejat'}
 ];
