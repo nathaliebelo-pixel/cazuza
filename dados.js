@@ -63,7 +63,6 @@ const FATOS = [
 // v: verso com ___ no lugar da palavra, r: resposta
 const LETRAS = [
   {v: 'Amor da minha vida, daqui até a eternidade, nossos destinos foram traçados na ___', r: 'maternidade', m: 'Exagerado', a: 'Cazuza, Ezequiel Neves e Leoni'},
-  {v: 'Ideologia, eu quero uma pra ___', r: 'viver', m: 'Ideologia', a: 'Cazuza e Frejat'},
   {v: 'Brasil, mostra tua ___', r: 'cara', m: 'Brasil', a: 'Cazuza, George Israel e Nilo Romero'},
   {v: 'Eu vejo o futuro repetir o ___', r: 'passado', m: 'O Tempo Não Para', a: 'Cazuza e Arnaldo Brandão'},
   {v: 'Pro dia nascer ___', r: 'feliz', m: 'Pro Dia Nascer Feliz', a: 'Cazuza e Frejat'},
@@ -72,8 +71,6 @@ const LETRAS = [
   {v: 'Protegi teu nome por ___', r: 'amor', m: 'Codinome Beija-Flor', a: 'Cazuza, Ezequiel Neves e Reinaldo Arias'},
   {v: 'Raspas e restos me ___', r: 'interessam', m: 'Maior Abandonado', a: 'Cazuza e Frejat'},
   {v: 'Senhoras e senhores, trago boas ___', r: 'novas', m: 'Boas Novas', a: 'Cazuza'},
-  {v: 'Eu nunca mais vou respirar se você não me ___', r: 'notar', m: 'Exagerado', a: 'Cazuza, Ezequiel Neves e Leoni'},
-  {v: 'Te trago mil rosas ___', r: 'roubadas', m: 'Exagerado', a: 'Cazuza, Ezequiel Neves e Leoni'},
   {v: 'Meus heróis morreram de ___, meus inimigos estão no poder', r: 'overdose', m: 'Ideologia', a: 'Cazuza e Frejat'},
   {v: 'A tua piscina tá cheia de ___', r: 'ratos', m: 'O Tempo Não Para', a: 'Cazuza e Arnaldo Brandão'},
   {v: 'Eu vejo um museu de grandes ___', r: 'novidades', m: 'O Tempo Não Para', a: 'Cazuza e Arnaldo Brandão'},
