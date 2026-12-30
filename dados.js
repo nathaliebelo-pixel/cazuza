@@ -62,7 +62,7 @@ const FATOS = [
 
 // v: verso com ___ no lugar da palavra, r: resposta
 const LETRAS = [
-  {v: 'Amor da minha vida, daqui até a eternidade, nossos destinos foram traçados ___', r: 'na maternidade', m: 'Exagerado', a: 'Cazuza, Ezequiel Neves e Leoni'},
+  {v: 'Amor da minha vida, daqui até a eternidade, nossos destinos foram traçados na ___', r: 'maternidade', m: 'Exagerado', a: 'Cazuza, Ezequiel Neves e Leoni'},
   {v: 'Ideologia, eu quero uma pra ___', r: 'viver', m: 'Ideologia', a: 'Cazuza e Frejat'},
   {v: 'Brasil, mostra tua ___', r: 'cara', m: 'Brasil', a: 'Cazuza, George Israel e Nilo Romero'},
   {v: 'Eu vejo o futuro repetir o ___', r: 'passado', m: 'O Tempo Não Para', a: 'Cazuza e Arnaldo Brandão'},
@@ -86,6 +86,4 @@ const LETRAS = [
   {v: 'A burguesia ___', r: 'fede', m: 'Burguesia', a: 'Cazuza, George Israel e Ezequiel Neves'},
   {v: 'Eu preciso dizer que te ___', r: 'amo', m: 'Preciso Dizer Que Te Amo', a: 'Cazuza, Dé e Bebel Gilberto'},
   {v: 'Vamos pedir ___', r: 'piedade', m: 'Blues da Piedade', a: 'Cazuza e Frejat'}
-  {v: '
-
 ];
