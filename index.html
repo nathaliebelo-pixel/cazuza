@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cazuza: vida, discos e quiz</title>
+<meta name="description" content="A vida e os discos de Cazuza, com um quiz de fatos e de completar a letra.">
+<meta name="theme-color" content="#ffd21f">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='a' x2='0' y2='1'%3E%3Cstop stop-color='%23ffd21f'/%3E%3Cstop offset='1' stop-color='%23ff5c8a'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='32' height='32' fill='url(%23a)'/%3E%3Cpath d='M23 11a8 8 0 1 0 0 10' fill='none' stroke='%23140f14' stroke-width='6'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<a class="pular" href="#quiz">Ir para o quiz</a>
+
+<header class="cartaz">
+  <nav aria-label="Seções"><a href="#vida">Vida</a><a href="#discos">Discos</a><a href="#quiz">Quiz</a></nav>
+  <h1>Cazuza</h1>
+  <div class="rodape-cartaz">
+    <p class="datas">Rio de Janeiro<br>4 de abril de 1958<br>7 de julho de 1990</p>
+    <p class="intro">Cantor, compositor e poeta do rock brasileiro. Viveu 32 anos e deixou versos que o país ainda sabe de cor. Você sabe?</p>
+    <a class="botao" href="#quiz">Fazer o quiz</a>
+  </div>
+</header>
+
+<main>
+<section id="vida" class="vida">
+  <h2>Uma vida em nove datas</h2>
+  <div class="anos" role="tablist" aria-label="Anos"></div>
+  <div class="momento" id="momento" role="tabpanel" tabindex="0"></div>
+  <div class="setas"><button type="button" id="antes">Anterior</button><button type="button" id="depois">Próxima</button></div>
+</section>
+
+<section id="discos" class="discos">
+  <h2>Os discos</h2>
+  <p>Três com o Barão Vermelho, seis em carreira solo. Toque em um deles para saber mais.</p>
+  <div id="lista"></div>
+</section>
+
+<section id="quiz" class="quiz">
+  <div id="palco"></div>
+</section>
+</main>
+
+<footer>
+  <p>Site feito por fã, sem fins comerciais e sem ligação com a família ou as gravadoras. Os versos aparecem só em trechos curtos, com seus autores.</p>
+  <p>Fontes: <a href="https://www.ebiografia.com/cazuza/">eBiografia</a>, <a href="https://www.vagalume.com.br/cazuza/biografia/">Vagalume</a>, <a href="https://rollingstone.com.br/?p=55880">Rolling Stone Brasil</a>, <a href="https://www4.ecad.org.br/noticias/saiba-qual-a-musica-de-cazuza-mais-tocada-no-brasil">Ecad</a>, <a href="https://en.wikipedia.org/wiki/Cazuza">Wikipedia</a>.</p>
+</footer>
+<script src="dados.js"></script>
+<script src="site.js"></script>
+</body>
+</html>
