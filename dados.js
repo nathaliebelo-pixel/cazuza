@@ -74,7 +74,7 @@ const LETRAS = [
   {v: 'Senhoras e senhores, trago boas ___', r: 'novas', m: 'Boas Novas', a: 'Cazuza'},
   {v: 'Eu nunca mais vou respirar se você não me ___', r: 'notar', m: 'Exagerado', a: 'Cazuza, Ezequiel Neves e Leoni'},
   {v: 'Te trago mil rosas ___', r: 'roubadas', m: 'Exagerado', a: 'Cazuza, Ezequiel Neves e Leoni'},
-  {v: 'Meus heróis morreram de ___', r: 'overdose', m: 'Ideologia', a: 'Cazuza e Frejat'},
+  {v: 'Meus heróis morreram de ___, meus inimigos estão no poder', r: 'overdose', m: 'Ideologia', a: 'Cazuza e Frejat'},
   {v: 'A tua piscina tá cheia de ___', r: 'ratos', m: 'O Tempo Não Para', a: 'Cazuza e Arnaldo Brandão'},
   {v: 'Eu vejo um museu de grandes ___', r: 'novidades', m: 'O Tempo Não Para', a: 'Cazuza e Arnaldo Brandão'},
   {v: 'Qual é o teu negócio? O nome do teu ___?', r: 'sócio', m: 'Brasil', a: 'Cazuza, George Israel e Nilo Romero'},
